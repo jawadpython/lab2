@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioTech Lab - Laboratoire Médical de Pointe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">BioTech</span>
+                <span class="logo-accent">Lab</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#recherche" class="nav-link">Recherche</a></li>
+                <li><a href="#equipe" class="nav-link">Équipe</a></li>
+                <li><a href="#rendez-vous" class="nav-link">Rendez-vous</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="particles-container" id="particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="gradient-text">Innovation</span>
+                <span class="gradient-text-2">Médicale</span>
+                <span class="gradient-text-3">du Futur</span>
+            </h1>
+            <p class="hero-subtitle">Technologie de pointe au service de la santé</p>
+            <div class="hero-buttons">
+                <a href="#rendez-vous" class="btn btn-primary">Prendre rendez-vous</a>
+                <a href="#services" class="btn btn-secondary">Découvrir nos services</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title reveal">Nos Services</h2>
+            <p class="section-subtitle reveal">Expertise scientifique de niveau international</p>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Biologie</h3>
+                    <p>Analyses biologiques avancées avec technologies de dernière génération</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Hématologie</h3>
+                    <p>Diagnostics hématologiques précis et rapides pour votre santé</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Virologie</h3>
+                    <p>Détection et analyse virale avec équipements de pointe</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Génétique</h3>
+                    <p>Tests génétiques et séquençage ADN pour diagnostics personnalisés</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Download Section -->
+    <section class="results-section">
+        <div class="container">
+            <div class="results-content reveal">
+                <h2 class="section-title">Télécharger vos résultats</h2>
+                <p class="section-subtitle">Accédez à vos analyses en toute sécurité</p>
+                <button class="btn btn-primary btn-large" id="downloadBtn">
+                    <span>Télécharger les résultats</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research & Innovation Section -->
+    <section id="recherche" class="research">
+        <div class="container">
+            <h2 class="section-title reveal">Recherche & Innovation</h2>
+            <p class="section-subtitle reveal">À la pointe de la science médicale</p>
+            <div class="research-grid">
+                <div class="research-card reveal">
+                    <div class="research-number">01</div>
+                    <h3>Thérapie Génique</h3>
+                    <p>Développement de traitements innovants basés sur la modification génétique</p>
+                    <div class="research-glow"></div>
+                </div>
+                <div class="research-card reveal">
+                    <div class="research-number">02</div>
+                    <h3>Biomarqueurs</h3>
+                    <p>Identification de nouveaux biomarqueurs pour diagnostics précoces</p>
+                    <div class="research-glow"></div>
+                </div>
+                <div class="research-card reveal">
+                    <div class="research-number">03</div>
+                    <h3>IA Médicale</h3>
+                    <p>Intelligence artificielle appliquée à l'analyse de données biologiques</p>
+                    <div class="research-glow"></div>
+                </div>
+                <div class="research-card reveal">
+                    <div class="research-number">04</div>
+                    <h3>Nanomédecine</h3>
+                    <p>Applications nanotechnologiques pour traitements ciblés</p>
+                    <div class="research-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="equipe" class="team">
+        <div class="container">
+            <h2 class="section-title reveal">Notre Équipe</h2>
+            <p class="section-subtitle reveal">Des scientifiques de renommée internationale</p>
+            <div class="team-grid">
+                <div class="team-card reveal">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop" alt="Dr. Marie Dubois">
+                        <div class="team-overlay"></div>
+                    </div>
+                    <h3>Dr. Marie Dubois</h3>
+                    <p class="team-role">Directrice de Recherche</p>
+                    <p class="team-bio">Spécialiste en génétique moléculaire avec 15 ans d'expérience</p>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=400&h=400&fit=crop" alt="Dr. Jean Martin">
+                        <div class="team-overlay"></div>
+                    </div>
+                    <h3>Dr. Jean Martin</h3>
+                    <p class="team-role">Chef de Laboratoire</p>
+                    <p class="team-bio">Expert en virologie et immunologie, PhD en Sciences Médicales</p>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=400&fit=crop" alt="Dr. Sophie Laurent">
+                        <div class="team-overlay"></div>
+                    </div>
+                    <h3>Dr. Sophie Laurent</h3>
+                    <p class="team-role">Responsable Hématologie</p>
+                    <p class="team-bio">Chercheuse en maladies hématologiques, auteure de 50+ publications</p>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=400&h=400&fit=crop" alt="Dr. Pierre Moreau">
+                        <div class="team-overlay"></div>
+                    </div>
+                    <h3>Dr. Pierre Moreau</h3>
+                    <p class="team-role">Bioinformaticien</p>
+                    <p class="team-bio">Spécialiste en analyse de données génomiques et IA médicale</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Form Section -->
+    <section id="rendez-vous" class="appointment">
+        <div class="container">
+            <h2 class="section-title reveal">Prendre un rendez-vous</h2>
+            <p class="section-subtitle reveal">Remplissez le formulaire ci-dessous</p>
+            <form class="appointment-form reveal">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nom">Nom complet</label>
+                        <input type="text" id="nom" name="nom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="telephone">Téléphone</label>
+                        <input type="tel" id="telephone" name="telephone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service souhaité</label>
+                        <select id="service" name="service" required>
+                            <option value="">Sélectionnez un service</option>
+                            <option value="biologie">Biologie</option>
+                            <option value="hematologie">Hématologie</option>
+                            <option value="virologie">Virologie</option>
+                            <option value="genetique">Génétique</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Date souhaitée</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="heure">Heure souhaitée</label>
+                        <input type="time" id="heure" name="heure" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message (optionnel)</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large">Envoyer la demande</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title reveal">Contact</h2>
+            <p class="section-subtitle reveal">Nous sommes à votre écoute</p>
+            <div class="contact-content">
+                <div class="contact-info reveal">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Adresse</h3>
+                            <p>123 Avenue de la Science<br>75015 Paris, France</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Téléphone</h3>
+                            <p>+33 1 23 45 67 89</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>contact@biotechlabs.fr</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map reveal">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937596!2d2.292292615674389!3d48.85837007928746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1234567890123!5m2!1sfr!2sfr"
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>BioTech Lab</h3>
+                    <p>Innovation médicale au service de votre santé</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#recherche">Recherche</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Biologie</a></li>
+                        <li><a href="#services">Hématologie</a></li>
+                        <li><a href="#services">Virologie</a></li>
+                        <li><a href="#services">Génétique</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 BioTech Lab. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Results Download -->
+    <div class="modal" id="downloadModal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <div class="modal-header">
+                <h2>Téléchargement des résultats</h2>
+            </div>
+            <div class="modal-body">
+                <p>Pour accéder à vos résultats, veuillez entrer votre numéro de dossier :</p>
+                <form class="modal-form">
+                    <div class="form-group">
+                        <label for="dossier">Numéro de dossier</label>
+                        <input type="text" id="dossier" name="dossier" placeholder="Ex: LAB-2024-XXXX" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dateNaissance">Date de naissance</label>
+                        <input type="date" id="dateNaissance" name="dateNaissance" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Accéder aux résultats</button>
+                </form>
+                <p class="modal-note">* Cette fonctionnalité est en démonstration. Aucune donnée réelle n'est traitée.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
